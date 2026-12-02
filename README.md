@@ -62,7 +62,7 @@ its own services list entry). `tests/vbox_drop.ps1` drops host files on a runnin
 
 GPL-3.0-only, for everything Phorepoc wrote here (`LICENSE`). `NOTICE` says which VirtualBox files the code is written to and under
 which licence each stands (the VMMDev headers are MIT, the clipboard and drag and drop headers GPL-3.0-only OR CDDL-1.0: Phorepoc
-takes the GPL). `rvmmdevchannel.h` is the image's own interface header, EPL-2.0 OR GPL-2.0-or-later, used under GPL-2.0-or-later.
+takes the GPL). `rvmmdevchannel.h` is Phorepoc's own copy of the image's interface header, GPL-3.0-only here.
 The written source offer is `SOURCE-OFFER.txt`; the package installs it with the licences.
 
 ## Next

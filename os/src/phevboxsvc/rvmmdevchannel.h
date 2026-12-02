@@ -1,5 +1,5 @@
 /* Copyright The Phorepoc Authors
- * SPDX-License-Identifier: EPL-2.0 OR GPL-2.0-or-later */
+ * SPDX-License-Identifier: GPL-3.0-only */
 
 // rvmmdevchannel.h -- OURS: the user-side API of the VirtualBox VMMDev request channel (xk_vmmchannel.cpp, built into ekern,
 // device "PheVmmDev"). A thin, generic channel: it carries a client's requests to the guest-additions device and nothing more.
